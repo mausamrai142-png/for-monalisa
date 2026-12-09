@@ -22,3 +22,15 @@
 .countdown i{font-style:normal;color:var(--gold);font-size:22px;margin-top:-12px}
 .surprise-message{max-width:450px;line-height:1.8;font-size:18px}
 @media(max-width:700px){.memories-section{padding:72px 22px}.memory-grid{grid-template-columns:1fr;gap:22px;max-width:420px}.memory-photo img{height:300px}.memory-video{margin-top:38px}.countdown{justify-content:center}.birthday-content>div:last-child{text-align:center}}
+
+/* A little cinematic music moment */
+.music-section{max-width:1100px;margin:auto;padding:90px 8vw;border-top:1px solid #ffffff13}
+.music-card{display:grid;grid-template-columns:260px 1fr;gap:55px;align-items:center;padding:clamp(28px,5vw,58px);background:linear-gradient(130deg,#3b2035,#241320);border:1px solid #e7a7b82b;box-shadow:0 25px 70px #0003}
+.vinyl-wrap{display:grid;place-items:center}.vinyl{width:220px;height:220px;border-radius:50%;display:grid;place-items:center;background:repeating-radial-gradient(circle,#171017 0 2px,#30202d 3px 4px,#171017 5px 6px);box-shadow:0 0 0 9px #1b101a,0 0 0 10px #d9bd9155,0 18px 35px #0008;animation:vinyl-spin 12s linear infinite}
+.vinyl-label{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#e9c7ce,#a65a78);color:#351a2e;font-family:"Playfair Display",serif;font-size:26px}.vinyl-label span{font-size:12px;color:#6b2845}
+.music-copy h2{font-family:"Playfair Display",serif;font-size:clamp(38px,5vw,58px);font-weight:500;line-height:1.1;margin:15px 0}.music-copy h2 em{color:var(--rose);font-weight:500}
+.music-copy>p:not(.eyebrow){font-size:13px;line-height:1.9;color:var(--muted);max-width:480px}.song-quote{font-family:"Playfair Display",serif;font-style:italic;font-size:21px!important;color:var(--rose)!important;margin:22px 0}
+.play-song{border:1px solid #e7a7b88a;background:#e7a7b817;color:var(--cream);padding:15px 23px;font:inherit;font-size:11px;letter-spacing:.1em;cursor:pointer;transition:.25s}.play-song:hover{background:#e7a7b82b;transform:translateY(-2px)}.play-song span{color:var(--rose);padding-right:10px}
+.music-note{font-size:10px!important;color:#b99aaa!important;margin-top:14px}.video-frame{max-width:850px;margin:30px auto 0;aspect-ratio:16/9;border:1px solid #e7a7b84a;box-shadow:0 20px 55px #0005}.video-frame iframe{width:100%;height:100%;border:0}
+@keyframes vinyl-spin{to{transform:rotate(360deg)}}
+@media(max-width:700px){.music-section{padding:72px 22px}.music-card{grid-template-columns:1fr;gap:30px;text-align:center}.vinyl{width:175px;height:175px}.music-copy>p:not(.eyebrow){margin-left:auto;margin-right:auto}.video-frame{margin-top:22px}}
